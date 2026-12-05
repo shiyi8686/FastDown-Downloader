@@ -77,8 +77,8 @@
 
 ▶ **点上方封面直接在线播放**（B 站，6 分钟，中文字幕）
 
-- 想离线看：下载 [`FastDown_v6.1_Tutorial_zh.mp4`](https://github.com/shiyi8686/FastDown/releases/download/v6.1/FastDown_v6.1_Tutorial_zh.mp4)（259 MB）
-- 字幕文件：[中文](https://github.com/shiyi8686/FastDown/releases/download/v6.1/FastDown_v6.1_Tutorial_zh.srt) · [English](https://github.com/shiyi8686/FastDown/releases/download/v6.1/FastDown_v6.1_Tutorial_en.srt)
+- 想离线看：下载 [`FastDown_v6.1_Tutorial_zh.mp4`](https://github.com/shiyi8686/FastDown-Downloader/releases/download/v6.1/FastDown_v6.1_Tutorial_zh.mp4)（259 MB）
+- 字幕文件：[中文](https://github.com/shiyi8686/FastDown-Downloader/releases/download/v6.1/FastDown_v6.1_Tutorial_zh.srt) · [English](https://github.com/shiyi8686/FastDown-Downloader/releases/download/v6.1/FastDown_v6.1_Tutorial_en.srt)
 
 > 不想看视频也行，下面「怎么用」5 步就是全部核心操作，装完 3 分钟能上手。
 
